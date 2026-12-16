@@ -47,3 +47,4 @@ Power BI Desktop · Power Query (M) · DAX · Star schema modeling
 - `Executtion Summary Dashboard.rar` — Power BI file (sample data)
 - `Model.png` — data model
 - 4 report screenshots
+
